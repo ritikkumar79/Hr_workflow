@@ -12,7 +12,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'http://localhost:5000',
+        target: 'https://hr-workflow-1.onrender.com',
         changeOrigin: true,
       },
     },
